@@ -1,0 +1,181 @@
+/* General Styling */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f5f5fa;
+    color: #25253a;
+    line-height: 1.7;
+}
+
+/* Navigation Bar */
+header {
+    background-color: #20243a;
+    color: white;
+    padding: 20px 6%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+}
+
+header h2 {
+    font-size: 22px;
+}
+
+nav {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 15px;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    font-size: 14px;
+}
+
+nav a:hover {
+    color: #a9b4ff;
+}
+
+/* Home Section */
+#home {
+    background: linear-gradient(135deg, #e4e8ff, #d9d5f5);
+    text-align: center;
+    padding: 110px 10%;
+}
+
+#home h1 {
+    font-size: 38px;
+    color: #343a75;
+    margin-bottom: 15px;
+}
+
+#home h2 {
+    margin-bottom: 15px;
+}
+
+#home p {
+    margin-bottom: 25px;
+}
+
+/* Button */
+.btn {
+    display: inline-block;
+    background-color: #343a75;
+    color: white;
+    padding: 12px 25px;
+    text-decoration: none;
+    border-radius: 6px;
+}
+
+.btn:hover {
+    background-color: #555fa8;
+}
+
+/* Common Sections */
+section {
+    padding: 65px 10%;
+}
+
+section h2 {
+    text-align: center;
+    color: #343a75;
+    margin-bottom: 25px;
+    font-size: 28px;
+}
+
+/* About Section */
+#about p {
+    max-width: 850px;
+    margin: auto;
+    text-align: center;
+}
+
+/* Skills Section */
+#skills {
+    background-color: #e9eaff;
+}
+
+.skills-container {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 15px;
+}
+
+.skill {
+    background-color: #343a75;
+    color: white;
+    padding: 12px 25px;
+    border-radius: 8px;
+}
+
+/* Projects Section */
+.project-card {
+    background-color: white;
+    padding: 25px;
+    margin: 20px auto;
+    max-width: 750px;
+    border-radius: 10px;
+    box-shadow: 0 3px 12px rgba(0, 0, 0, 0.08);
+}
+
+.project-card h3 {
+    color: #343a75;
+    margin-bottom: 10px;
+}
+
+/* Certifications */
+#certifications {
+    background-color: #e9eaff;
+    text-align: center;
+}
+
+/* Contact Section */
+#contact {
+    text-align: center;
+}
+
+#contact a {
+    color: #343a75;
+    text-decoration: none;
+}
+
+/* Footer */
+footer {
+    background-color: #20243a;
+    color: white;
+    text-align: center;
+    padding: 20px;
+}
+
+/* Mobile Responsive Design */
+@media (max-width: 600px) {
+
+    header {
+        justify-content: center;
+        gap: 15px;
+    }
+
+    nav {
+        justify-content: center;
+    }
+
+    #home h1 {
+        font-size: 28px;
+    }
+
+    section {
+        padding: 45px 6%;
+    }
+}
